@@ -1,0 +1,15 @@
+{
+  "name": "scraper-whosampled",
+  "version": "1.0.0",
+  "main": "scraper_multi.js",
+  "scripts": {
+    "scrape": "node scraper_multi.js",
+    "images": "node download_covers.js",
+    "merge": "node merge_json.js",
+    "createCSV": "node export_csv.js",
+    "start": "node scraper_multi.js && node download_covers.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

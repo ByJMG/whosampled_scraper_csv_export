@@ -1,0 +1,13 @@
+[
+  {
+    "file": "labi_siffre_whosampled.json",
+    "year_max": 1990,
+    "split": false
+  },
+  {
+    "file": "feeling_good_nina_simone_whosampled.json",
+    "year_max": null,
+    "split": true
+  }
+]
+

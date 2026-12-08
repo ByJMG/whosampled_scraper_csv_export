@@ -1,0 +1,13 @@
+# Dépendances Node.js
+node_modules/
+
+# Dossiers de données générées localement
+json/
+images/
+csv/
+csv_error/
+# Fichiers système et logs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
