@@ -1,5 +1,4 @@
-
-# WhoSampled Scraper & Tune My Music Export for Deezer (Tune My Music)
+# WhoSampled Scraper & Deezer Export (Tune My Music)
 
 An automated Node.js and Playwright tool designed to extract discographies, covers (`Covered in`), original tracks (`Is a cover of`), albums, and cover art from WhoSampled, and export them into CSV files ready for **Tune My Music / Deezer**.
 
@@ -99,3 +98,7 @@ Allows you to select specific JSON files to convert to CSV and apply custom filt
   1. Go to [tunemymusic.com](https://tunemymusic.com).
   2. Select **Upload file** as the source and pick your generated file from the `csv/` folder.
   3. Select **Deezer** as the destination. Column headers (`Track Name`, `Artist Name`, `Album Name`) and artist names are pre-cleaned to maximize automatic track matching.
+
+## Credits
+
+Built with AI(Google Chrome-AI Mode) assistance (architecture, Playwright scraping logic, and CSV formatting).
